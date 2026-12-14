@@ -3,7 +3,7 @@
 A fully responsive frontend streaming platform interface built by a CSE Diploma student to showcase modern UI layout, interactive components, and core web development concepts.
 
 ## 🌐 Live Demo
-**[View Live Project on Vercel](https://ui-project-khaki-five.vercel.app)**
+**[View Live Project on Vercel](https://ui-project-puce.vercel.app)**
 
 ## ✨ Features
 
